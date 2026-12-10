@@ -216,7 +216,7 @@ claude mcp add omniroute --type http --url http://localhost:20128/api/mcp/stream
 
 **Qué es:** La credencial que usás para conectarte a OmniRoute desde tu IDE.
 
-**Tu API key actual:** `sk-76271c13fa948d38-dd5a27-0207b254`
+**Tu API key actual:** `<OMNIROUTE_API_KEY>` (guardala en una variable de entorno, no en el repo)
 
 **Scopes:**
 - `self:usage` → Solo puede hacer peticiones de chat (no gestión)
